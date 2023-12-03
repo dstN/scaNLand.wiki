@@ -2,7 +2,7 @@
 
 ## Phase 1: Project Setup
 
-### [1. **Define Requirements:**](https://github.com/dstN/scaNLand/wiki/1.-Define-Requirements)
+### [1. **Define Requirements:**](https://github.com/dstN/scaNLand/wiki/Detailed-Requirements)
    - Gather detailed requirements for the app.
    - Identify the structure of the database and required API endpoints.
 

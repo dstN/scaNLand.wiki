@@ -1,5 +1,3 @@
-### Project Plan: Mobile App with Code Scanner (No QR Code)
-
 #### Phase 1: Project Setup
 
 1. **Define Requirements:**

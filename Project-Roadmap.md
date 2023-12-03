@@ -1,5 +1,3 @@
-Certainly! Let's tailor the project plan to your specifications. In this plan, we'll use NestJS with MySQL for the backend and Ionic with Vue.js for the frontend.
-
 ### Project Plan: Mobile App with Code Scanner (No QR Code)
 
 #### Phase 1: Project Setup

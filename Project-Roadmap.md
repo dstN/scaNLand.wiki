@@ -1,4 +1,6 @@
-#### Phase 1: Project Setup
+# Project Roadmap
+
+## Phase 1: Project Setup
 
 1. **Define Requirements:**
    - Gather detailed requirements for the app.
@@ -20,7 +22,7 @@
    - Define API endpoints for scanning a code and fetching information.
    - Document the API using OpenAPI or Swagger.
 
-#### Phase 2: Backend Development
+## Phase 2: Backend Development
 
 1. **Implement Code Scanning Endpoint:**
    - Set up a NestJS route to handle code scanning requests.
@@ -39,7 +41,7 @@
    - Write unit tests for each backend module.
    - Ensure proper error handling and code coverage.
 
-#### Phase 3: Frontend Development
+## Phase 3: Frontend Development
 
 1. **Setup Frontend Project:**
    - Create a new Ionic project with Vue.js.
@@ -61,7 +63,7 @@
    - Implement feedback mechanisms for successful scans and error scenarios.
    - Provide appropriate messages and notifications.
 
-#### Phase 4: Testing and Deployment
+## Phase 4: Testing and Deployment
 
 1. **Integration Testing:**
    - Perform integration tests to ensure smooth communication between the frontend and backend.
@@ -76,7 +78,7 @@
    - Deploy the backend and frontend to a suitable hosting platform.
    - Set up continuous integration and deployment (CI/CD) if applicable.
 
-#### Phase 5: Documentation and Training
+## Phase 5: Documentation and Training
 
 1. **Document Code:**
    - Create documentation for the codebase, API, and database schema.
@@ -87,7 +89,7 @@
 3. **Training:**
    - Conduct training sessions for users or support personnel.
 
-#### Phase 6: Maintenance and Updates
+## Phase 6: Maintenance and Updates
 
 1. **Monitoring:**
    - Set up monitoring tools to detect and address issues promptly.
@@ -97,5 +99,3 @@
 
 3. **Feature Updates:**
    - Plan for future updates and feature enhancements based on user feedback.
-
-Ensure good communication between your backend and frontend development teams for a cohesive and efficient development process. Adjust the plan as needed based on project specifics and team capabilities.

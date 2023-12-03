@@ -1,5 +1,3 @@
-# Project Roadmap
-
 ## Phase 1: Project Setup
 
 1. **Define Requirements:**

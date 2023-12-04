@@ -6,9 +6,7 @@
 
 ### [2. **Choose Backend Technology:**](https://github.com/dstN/scaNLand/wiki/Choose-Backend-Technology)
 
-### 3. **Setup Backend Project:**
-   - Initialize version control (e.g., Git) for the project.
-   - Configure the project structure and dependencies.
+### [3. **Setup Backend Project:**](https://github.com/dstN/scaNLand/wiki/Setup-Backend)
 
 ### 4. **Choose Database:**
    - Choose MySQL as the database.

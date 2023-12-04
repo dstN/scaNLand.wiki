@@ -6,7 +6,7 @@
    - Gather detailed requirements for the app.
    - Identify the structure of the database and required API endpoints.
 
-### 2. **Choose Backend Technology:**
+### [2. **Choose Backend Technology:**](https://github.com/dstN/scaNLand/wiki/Choose-Backend-Technology)
    - Choose NestJS for the backend.
    - Set up a new NestJS project.
 

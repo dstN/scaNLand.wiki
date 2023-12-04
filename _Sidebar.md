@@ -3,12 +3,8 @@
 ## Phase 1: Project Setup
 
 ### [1. **Define Requirements:**](https://github.com/dstN/scaNLand/wiki/Detailed-Requirements)
-   - Gather detailed requirements for the app.
-   - Identify the structure of the database and required API endpoints.
 
 ### [2. **Choose Backend Technology:**](https://github.com/dstN/scaNLand/wiki/Choose-Backend-Technology)
-   - Choose NestJS for the backend.
-   - Set up a new NestJS project.
 
 ### 3. **Setup Backend Project:**
    - Initialize version control (e.g., Git) for the project.
